@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:weightSum="10">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/contenedor_horizontal"
+        android:name="com.example.listafifas.ui.juegos.vistas.PlataformasFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2" />
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/contenedor_vertical"
+        android:name="com.example.listafifas.ui.juegos.vistas.JuegosFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="8" />
+</LinearLayout>
